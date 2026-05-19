@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mais Perto de Deus</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        background: #000;
+        overflow: hidden;
+      }
+
+      .slide {
+        width: 100vw;
+        height: 100vh;
+        display: none;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+      }
+
+      .slide.active {
+        display: block;
+      }
+
+      .overlay {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.68);
+      }
+
+      .content {
+        position: relative;
+        z-index: 2;
+        color: white;
+        width: 85%;
+        max-width: 1200px;
+        margin: auto;
+        padding-top: 80px;
+      }
+
+      h1 {
+        font-size: 68px;
+        color: #facc15;
+        margin-bottom: 25px;
+      }
+
+      h2 {
+        font-size: 48px;
+        color: #60a5fa;
+        margin-bottom: 25px;
+      }
+
+      h3 {
+        font-size: 36px;
+        color: #fbbf24;
+        margin-bottom: 20px;
+      }
+
+      p {
+        font-size: 30px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+      }
+
+      li {
+        font-size: 30px;
+        margin-bottom: 18px;
+        margin-left: 35px;
+      }
+
+      .verse {
+        color: #d1d5db;
+        font-style: italic;
+      }
+
+      .controls {
+        position: fixed;
+        bottom: 25px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        z-index: 999;
+      }
+
+      button {
+        padding: 14px 32px;
+        border: none;
+        border-radius: 12px;
+        font-size: 20px;
+        cursor: pointer;
+        background: #2563eb;
+        color: white;
+      }
+
+      button:hover {
+        background: #1d4ed8;
+      }
+
+      .slide-number {
+        position: absolute;
+        bottom: 25px;
+        right: 30px;
+        color: white;
+        z-index: 5;
+        font-size: 22px;
+      }
+
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 42px;
+        }
+        h2 {
+          font-size: 30px;
+        }
+        h3 {
+          font-size: 24px;
+        }
+        p,
+        li {
+          font-size: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- CAPA -->
+    <section
+      class="slide active"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>MAIS PERTO DE DEUS</h1>
+        <h2>Série Devocional</h2>
+        <p>
+          3 semanas aprendendo a voltar ao primeiro amor, ouvir a voz de Deus e
+          viver o propósito.
+        </p>
+      </div>
+      <div class="slide-number">1</div>
+    </section>
+
+    <!-- SEMANA 1 -->
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>SEMANA 1</h1>
+        <h2>Voltando ao Primeiro Amor</h2>
+        <p class="verse">
+          “Tenho, porém, contra você que abandonou o seu primeiro amor.”
+          <br />Apocalipse 2:4
+        </p>
+      </div>
+      <div class="slide-number">2</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1490730141103-6cac27aaab94?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Introdução</h2>
+        <p>
+          Muitas pessoas continuam frequentando a igreja, mas perderam a
+          intensidade da presença de Deus.
+        </p>
+        <p>
+          Continuam cantando, servindo e participando, mas o coração já não
+          queima como antes.
+        </p>
+        <p>Deus não deseja apenas rotina. Ele deseja relacionamento.</p>
+      </div>
+      <div class="slide-number">3</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>1. Deus sente falta da nossa presença</h2>
+        <ul>
+          <li>Não é sobre religião.</li>
+          <li>É sobre intimidade.</li>
+          <li>Deus quer tempo conosco.</li>
+          <li>O Senhor sente saudade da nossa presença.</li>
+        </ul>
+      </div>
+      <div class="slide-number">4</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>2. O mundo tenta roubar nossa paixão espiritual</h2>
+        <ul>
+          <li>Distrações.</li>
+          <li>Pecado escondido.</li>
+          <li>Cansaço espiritual.</li>
+          <li>Excesso de preocupações.</li>
+          <li>Falta de oração.</li>
+        </ul>
+      </div>
+      <div class="slide-number">5</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>3. Sempre existe caminho de volta</h2>
+        <ul>
+          <li>Arrependimento.</li>
+          <li>Voltar à oração.</li>
+          <li>Buscar novamente a presença de Deus.</li>
+          <li>Recomeçar.</li>
+        </ul>
+      </div>
+      <div class="slide-number">6</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1527576539890-dfa815648363?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Aplicação</h2>
+        <p>Como está sua vida espiritual hoje?</p>
+        <p>Você ainda sente alegria na presença de Deus?</p>
+        <p>Ainda existe fome pela presença do Senhor?</p>
+      </div>
+      <div class="slide-number">7</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1508780709619-79562169bc64?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Conclusão</h2>
+        <p>Deus não desistiu de você.</p>
+        <p>O fogo pode voltar a acender.</p>
+        <p>Ainda existe tempo para recomeçar.</p>
+      </div>
+      <div class="slide-number">8</div>
+    </section>
+
+    <!-- SEMANA 2 -->
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>SEMANA 2</h1>
+        <h2>Aprendendo a Ouvir a Voz de Deus</h2>
+        <p class="verse">
+          “As minhas ovelhas ouvem a minha voz.”
+          <br />João 10:27
+        </p>
+      </div>
+      <div class="slide-number">9</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Introdução</h2>
+        <p>Vivemos em um mundo cheio de vozes.</p>
+        <p>Opiniões, redes sociais, medo, ansiedade e distrações.</p>
+        <p>Mas Deus continua falando.</p>
+      </div>
+      <div class="slide-number">10</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>1. Deus fala através da Palavra</h2>
+        <ul>
+          <li>A Bíblia é a voz de Deus escrita.</li>
+          <li>Quem lê a Palavra aprende a reconhecer Deus.</li>
+          <li>Deus revela direção através das Escrituras.</li>
+        </ul>
+      </div>
+      <div class="slide-number">11</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>2. Deus fala no secreto</h2>
+        <ul>
+          <li>Intimidade gera direção.</li>
+          <li>Quem busca no secreto recebe respostas.</li>
+          <li>O silêncio também ensina.</li>
+        </ul>
+      </div>
+      <div class="slide-number">12</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1519996529931-28324d5a630e?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>3. Precisamos aprender a obedecer</h2>
+        <ul>
+          <li>Não adianta apenas ouvir.</li>
+          <li>Precisamos praticar.</li>
+          <li>Obediência libera crescimento espiritual.</li>
+        </ul>
+      </div>
+      <div class="slide-number">13</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1519834785169-98be25ec3f84?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Aplicação</h2>
+        <p>Você tem separado tempo para ouvir Deus?</p>
+        <p>Qual voz você mais tem ouvido?</p>
+      </div>
+      <div class="slide-number">14</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Conclusão</h2>
+        <p>Quando Deus fala, tudo muda.</p>
+        <p>Precisamos aprender a ouvir a voz do Senhor.</p>
+      </div>
+      <div class="slide-number">15</div>
+    </section>
+
+    <!-- SEMANA 3 -->
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1493246318656-5bfd4cfb29b8?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h1>SEMANA 3</h1>
+        <h2>Vivendo o Propósito de Deus</h2>
+        <p class="verse">
+          “Porque somos criação de Deus realizada em Cristo Jesus.”
+          <br />Efésios 2:10
+        </p>
+      </div>
+      <div class="slide-number">16</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Introdução</h2>
+        <p>Você não nasceu por acaso.</p>
+        <p>Existe um propósito de Deus para sua vida.</p>
+      </div>
+      <div class="slide-number">17</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>1. Deus chama pessoas imperfeitas</h2>
+        <ul>
+          <li>Moisés tinha medo.</li>
+          <li>Pedro falhou.</li>
+          <li>Davi errou.</li>
+          <li>Mesmo assim, Deus os usou.</li>
+        </ul>
+      </div>
+      <div class="slide-number">18</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>2. O propósito começa no pouco</h2>
+        <ul>
+          <li>Pequenas atitudes.</li>
+          <li>Fidelidade.</li>
+          <li>Serviço.</li>
+          <li>Disponibilidade.</li>
+        </ul>
+      </div>
+      <div class="slide-number">19</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>3. O propósito não é fama, é obediência</h2>
+        <ul>
+          <li>Fazer a vontade de Deus vale mais que reconhecimento.</li>
+          <li>O céu procura pessoas disponíveis.</li>
+          <li>Deus usa quem está disposto.</li>
+        </ul>
+      </div>
+      <div class="slide-number">20</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Aplicação</h2>
+        <p>Você tem vivido apenas para si?</p>
+        <p>Como Deus pode usar sua vida hoje?</p>
+      </div>
+      <div class="slide-number">21</div>
+    </section>
+
+    <section
+      class="slide"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1920&quot;);
+      "
+    >
+      <div class="overlay"></div>
+      <div class="content">
+        <h2>Encerramento da Série</h2>
+        <p>Deus deseja aproximar você da presença dEle.</p>
+        <p>O primeiro amor pode voltar.</p>
+        <p>A voz de Deus pode ser ouvida.</p>
+        <p>E o propósito do Senhor pode se cumprir na sua vida.</p>
+      </div>
+      <div class="slide-number">22</div>
+    </section>
+
+    <div class="controls">
+      <button onclick="prevSlide()">◀ Voltar</button>
+      <button onclick="nextSlide()">Próximo ▶</button>
+    </div>
+
+    <script>
+      const slides = document.querySelectorAll(".slide");
+      let current = 0;
+
+      function showSlide(index) {
+        slides.forEach((slide) => {
+          slide.classList.remove("active");
+        });
+
+        slides[index].classList.add("active");
+      }
+
+      function nextSlide() {
+        current++;
+
+        if (current >= slides.length) {
+          current = 0;
+        }
+
+        showSlide(current);
+      }
+
+      function prevSlide() {
+        current--;
+
+        if (current < 0) {
+          current = slides.length - 1;
+        }
+
+        showSlide(current);
+      }
+
+      // teclado
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") {
+          nextSlide();
+        }
+
+        if (e.key === "ArrowLeft") {
+          prevSlide();
+        }
+      });
+    </script>
+  </body>
+</html>
+``` --- # O QUE ESSE SITE TEM ✅ Estilo PowerPoint profissional ✅ 22 slides
+completos ✅ Cada ponto separado em slide ✅ Fundo em tela cheia ✅ Botões de
+navegação ✅ Controle pelas setas do teclado ✅ Sem reprodução automática ✅
+Visual moderno para igreja/devocional ✅ Funciona no notebook, TV ou projetor ✅
+Responsivo
